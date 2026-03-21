@@ -35,7 +35,7 @@ const Journals = async () => {
             {journals.map((journal) => (
                 <div
                     key={journal._id}
-                    className="bg-white text-white dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-700 hover:border-blue-500 transition-all flex flex-col h-full shadow-sm hover:shadow-xl"
+                    className="bg-white text-white dark:bg-gray-800 p-8 rounded-2xl border border-gray-100 dark:border-gray-600 hover:border-blue-500 transition-all flex flex-col h-full shadow-sm hover:shadow-xl"
                 >
                     <div className="mb-4">
                         <h3 className="text-xl font-bold group-hover:text-blue-600 transition-colors">
