@@ -32,6 +32,7 @@ export default function CreateJournalPage() {
             }
 
             alert("New jouranl created")
+            router.push('/dashboard');
 
         } catch (err: any) {
             setError(err.message);
