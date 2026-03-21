@@ -7,11 +7,12 @@ import { useRouter } from 'next/navigation';
 export default function LoginPage() {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
+    const [loading, setloading] = useState(false);
     const router = useRouter();
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-
+        setloading(true);
         const res = await fetch("/api/auth/login", {
             method: "POST",
             headers: {
@@ -25,6 +26,7 @@ export default function LoginPage() {
             alert(data.message || "Failed to login. Please try again.");
             return router.push("/login");
         }
+        setloading(false);
         router.push("/dashboard");
 
     };

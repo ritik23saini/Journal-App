@@ -37,7 +37,7 @@ export async function POST(req: Request) {
 
         // 5. Generate the JWT payload so they are logged in immediately
         const tokenPayload = {
-            userId: newUser._id,
+            userId: newUser._id.toString(),
             email: newUser.email,
         };
 
